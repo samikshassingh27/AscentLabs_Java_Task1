@@ -1,0 +1,45 @@
+________________________
+| NUMBER GUESSING GAME |
+________________________
+Welcome to the Number Guessing Game!
+Guess the secret number and test your luck!
+
+Select Difficulty Level:
+1. Easy   (1 - 50)
+2. Medium (1 - 100)
+3. Hard   (1 - 200)
+Choose difficulty: 2
+
+I have selected a number between 1 and 100.
+Try to guess the number!
+
+Enter your guess: 50
+Too Low! Try a larger number.
+
+Enter your guess: 80
+Too Low! Try a larger number.
+
+Enter your guess: 90
+Too Low! Try a larger number.
+
+Enter your guess: 99
+
+Congratulations! You guessed correctly!
+The secret number was: 99
+Total attempts: 4
+New Best Score!
+
+Would you like to play again?
+1. Yes
+2. No
+Enter your choice: 4
+Invalid input! Enter a number between 1 and 2.
+Enter your choice: ddkfdg
+Invalid input! Please enter a valid number.
+Enter your choice: 2
+
+__________________________
+| THANK YOU FOR PLAYING! |
+__________________________
+Your best score: 4 attempts
+Goodbye!
