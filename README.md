@@ -42,8 +42,9 @@ AscentLabs_Java_Task1/
 │   └── Main.java
 │
 ├── screenshots/
-│
-└── README.md
+├── README.md
+├── REFLECTION.md
+└── sample-run.txt
 ```
 
 ## How to Run the Project
